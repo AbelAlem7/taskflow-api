@@ -23,7 +23,7 @@ TaskFlow API is a backend project developed to practice server-side programming,
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/AbelAlem7/taskflow-api
 cd taskflow-api
 ```
 
